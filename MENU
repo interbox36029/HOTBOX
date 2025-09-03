@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú HOTBOX</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #000;
+color: #fff;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+header {
+background-color: #111;
+padding: 20px;
+}
+header img {
+max-width: 180px;
+}
+h1 {
+color: #ff0000;
+font-size: 36px;
+margin: 20px 0;
+}
+h2 {
+color: #ffcc00;
+margin-top: 30px;
+font-size: 26px;
+border-bottom: 2px solid #ff0000;
+display: inline-block;
+padding-bottom: 5px;
+}
+ul {
+list-style: none;
+padding: 0;
+}
+li {
+font-size: 20px;
+margin: 8px 0;
+}
+.precio {
+color: #ffcc00;
+font-weight: bold;
+margin-left: 10px;
+}
+footer {
+margin-top: 40px;
+padding: 20px;
+background: #111;
+color: #aaa;
+}
+</style>
+</head>
+<body>
+<header>
+<img src="logo_hotbox.png" alt="Logo HOTBOX">
+</header>
+
+
+<h1>MENÚ HOTBOX</h1>
+
+
+<section>
+<h2>🌭 HOT DOGS</h2>
+<ul>
+<li>Sencillo <span class="precio">$40</span></li>
+<li>Con piña <span class="precio">$45</span></li>
+</ul>
+</section>
+
+
+<section>
+<h2>🍔 HAMBURGUESAS</h2>
+<ul>
+<li>Sencilla <span class="precio">$50</span></li>
+<li>Con tocino y queso <span class="precio">$60</span></li>
+</ul>
+</section>
+
+
+<section>
+<h2>🍗 ALITAS</h2>
+<ul>
+<li>6 piezas <span class="precio">$70</span></li>
+<li>12 piezas <span class="precio">$120</span></li>
+</ul>
+</section>
+
+
+<section>
+<h2>🍟 PAPAS FRITAS</h2>
+<ul>
+<li>Normales <span class="precio">$30</span></li>
+<li>Con queso <span class="precio">$40</span></li>
+</html>
